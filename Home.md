@@ -13,5 +13,6 @@ Memo points:
 * refer projects that share the open/free our vision and offer to collaborate; some links:
 
 https://blockchainhub.net/
+
 https://github.com/sherminvo/TokenEconomyBook/wiki
 
