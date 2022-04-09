@@ -10,4 +10,8 @@ Let's list macro road map:
 
 Memo points:
 
-* refer projects that share the open/free our vision ( e.g. http://blockchainhub.net/ ) and offer to collaborate
+* refer projects that share the open/free our vision and offer to collaborate; some links:
+
+https://blockchainhub.net/
+https://github.com/sherminvo/TokenEconomyBook/wiki
+
